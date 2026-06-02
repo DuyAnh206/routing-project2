@@ -1,0 +1,43 @@
+{
+  "routers": ["A", "B", "C", "D"],
+  "clients": ["a", "b"],
+  "client_send_rate": 10,
+  "end_time": 100,
+
+  "links": [
+    ["A","B", 1, 1, 6, 6],
+    ["A","C", 2, 1, 1, 1],
+    ["A","D", 3, 1, 3, 3],
+    ["B","C", 2, 2, 4, 4],
+    ["B","D", 3, 2, 1, 1],
+    ["C","D", 3, 3, 1, 1]
+  ],
+
+  "changes": [],
+
+  "correct_routes": [
+  ],
+
+  "visualize": {
+    "grid_size": 3,
+    "locations": {
+      "A":[0,0],
+      "B":[1,0],
+      "C":[1,1],
+      "D":[0,1],
+      "a":[0,2],
+      "b":[1,2]
+    },
+    "canvas_width": 800,
+    "canvas_height": 800,
+    "time_multiplier": 20,
+    "latency_correction": 1.5,
+    "animate_rate": 40,
+    "router_color": "red",
+    "client_color": "DodgerBlue2",
+    "line_color": "orange",
+    "inactiveColor": "gray",
+    "line_width": 6,
+    "line_font_size": 16
+  }
+}
